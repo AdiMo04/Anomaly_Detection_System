@@ -261,6 +261,48 @@ docker compose down
 
 The PostgreSQL named volume and MLflow bind-mounted files are used to preserve data across container restarts. Avoid `docker compose down -v` if you want to retain the PostgreSQL volume.
 
+## Deployment
+
+The application can be accessed remotely using **Cloudflare Quick Tunnel**.
+
+### Deployment Architecture
+
+- **Frontend:** React application served through Nginx.
+- **Backend:** FastAPI application running inside Docker.
+- **Database:** PostgreSQL managed through Docker Compose.
+- **Reverse Proxy:** Nginx forwards API requests to the FastAPI backend.
+- **Authentication:** HTTP Basic Authentication protects the application and API endpoints.
+- **HTTPS Access:** Cloudflare Quick Tunnel provides a public HTTPS endpoint.
+
+### Deployment Steps
+
+1. Start Docker Desktop.
+2. Navigate to the project root directory.
+3. Start all application services:
+
+   ```bash
+   docker compose up -d --build
+   ```
+
+4. Start a Cloudflare Quick Tunnel:
+
+   ```bash
+   cloudflared tunnel --url http://127.0.0.1:5173
+   ```
+
+5. Open the generated HTTPS URL in a browser.
+6. Authenticate using the configured Basic Authentication credentials.
+
+### Deployment Notes
+
+- Cloudflare Quick Tunnel does not require a Cloudflare account.
+- The generated public URL is temporary and may change when the tunnel restarts.
+- The host machine must remain powered on and connected to the internet.
+- Docker containers and the Cloudflare Tunnel process must remain running for remote access.
+- Authentication credentials and environment variables must never be committed to version control.
+- This setup is intended for demonstration and testing, not permanent production hosting.
+
+
 ## API Endpoints
 
 | Method | Endpoint | Description |

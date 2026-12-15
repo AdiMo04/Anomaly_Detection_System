@@ -45,3 +45,6 @@ docker_mlflow/
 
 # Generated notebook training artifacts
 notebooks/results/
+
+# Local authentication credentials
+/secrets/
