@@ -42,6 +42,41 @@ flowchart TD
 | Deployment | Docker, Docker Compose |
 | Evaluation | Scikit-learn, ROC-AUC |
 
+
+## Application Screenshots
+
+### 1. Dashboard Overview
+
+The main dashboard provides an overview of the visual inspection platform, including inspection statistics and model usage.
+
+![Dashboard Overview](screenshots/dashboard_1.png)
+
+### 2. Normal Product Inspection
+
+Demonstrates the inspection workflow for a normal product using the anomaly detection system.
+
+![Normal Product Inspection](screenshots/dashboard_2.png)
+
+### 3. Defective Product Inspection
+
+Shows the detection of a defective product, including anomaly visualization through the generated heatmap.
+
+![Defective Product Inspection](screenshots/dashboard_3.png)
+
+### 4. Inspection History
+
+Displays previously performed inspections with their prediction results, anomaly scores, and filtering capabilities.
+
+![Inspection History](screenshots/dashboard_4.png)
+
+### 5. Analytics Dashboard
+
+Provides visual insights into inspection statistics, defect distribution, and model usage.
+
+![Analytics Dashboard](screenshots/dashboard_5.png)
+
+
+
 ## Model Performance
 
 The models were evaluated on 83 test images from the MVTec AD bottle dataset.
