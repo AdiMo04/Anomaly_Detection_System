@@ -1,0 +1,26 @@
+
+# Deep Learning
+torch==2.15.0
+torchvision==0.29.2
+anomalib==2.8.0
+
+# Backend
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+
+# Data processing and image handling
+numpy==2.5.5
+pandas==3.1.2
+Pillow==13.0.0
+opencv-python-headless
+
+# Database
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+
+# Configuration
+python-dotenv==1.2.4
+
+# Experiment tracking
+mlflow==3.18.0

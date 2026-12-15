@@ -1,0 +1,6 @@
+{
+    "model": "CNN Autoencoder",
+    "image_level_roc_auc": 0.47698412698412695,
+    "pixel_level_roc_auc": 0.685663195580635,
+    "total_test_images": 83
+}

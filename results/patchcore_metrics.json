@@ -1,0 +1,7 @@
+{
+    "model": "PatchCore",
+    "image_level_roc_auc": 0.9714285714285714,
+    "pixel_level_roc_auc": 0.9737267072496761,
+    "total_test_images": 83,
+    "memory_bank_size": 21401
+}

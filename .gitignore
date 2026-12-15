@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example configuration files
+!.env.example
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+venv_old/
+patchcore_env/
+
+# macOS
+.DS_Store
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Dataset and trained models
+data/
+models/
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+
+backups/
+*.dump
+
+# Docker MLflow data
+docker_mlflow/
+
+# Generated notebook training artifacts
+notebooks/results/
